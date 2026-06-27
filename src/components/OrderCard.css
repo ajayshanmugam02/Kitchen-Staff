@@ -1,0 +1,162 @@
+.oc {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 14px 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: box-shadow 0.15s;
+}
+
+.oc:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.oc--done {
+  opacity: 0.72;
+}
+
+/* Header */
+.oc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.oc-id {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-1);
+  letter-spacing: 0.01em;
+}
+
+/* Timer pill */
+.oc-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--orange);
+  background: var(--orange-pill);
+  border: 1px solid #FFD9B8;
+  padding: 3px 8px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.oc-timer--late {
+  color: var(--red);
+  background: var(--red-pill);
+  border-color: #FECACA;
+}
+
+/* Type row */
+.oc-meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-3);
+}
+
+.oc-type-icon {
+  display: flex;
+  align-items: center;
+  color: var(--text-4);
+}
+
+.oc-type-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-3);
+}
+
+/* Items count */
+.oc-item-count {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--text-4);
+}
+
+/* Items list */
+.oc-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.oc-item {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.oc-qty {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--orange);
+  min-width: 22px;
+  flex-shrink: 0;
+}
+
+.oc-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+
+/* Action area */
+.oc-action {
+  margin-top: 4px;
+}
+
+/* Orange CTA button */
+.oc-btn {
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(249,115,22,0.28);
+  transition: background 0.13s, box-shadow 0.13s, transform 0.1s;
+}
+
+.oc-btn:hover {
+  background: #EA6B0A;
+  box-shadow: 0 4px 14px rgba(249,115,22,0.38);
+  transform: translateY(-1px);
+}
+
+.oc-btn:active {
+  transform: translateY(0);
+}
+
+/* Completed green pill */
+.oc-done-badge {
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--green-bg);
+  color: var(--green-text);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
