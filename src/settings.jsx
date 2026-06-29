@@ -4,53 +4,16 @@ function Settings() {
   return (
     <div className="page">
 
-      {/* Top Bar */}
-      <div className="topbar">
-
-        <div className="top-left">
-          <p>KITCHEN DISPLAY SYSTEM</p>
-          <h2>Live Orders Board</h2>
-        </div>
-
-        <div className="search-box">
-          🔍
-          <input
-            type="text"
-            placeholder="Search order number (e.g. ORD-1054)"
-          />
-        </div>
-
-        <div className="top-right">
-
-          <div className="time-box">
-            🕒 06:33:50 PM
-          </div>
-
-          <div className="notification">
-            🔔
-            <span>3</span>
-          </div>
-
-          <div className="profile">
-            <div className="avatar">AK</div>
-
-            <div>
-              <h4>Arjun K.</h4>
-              <p>Kitchen Staff</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
       {/* Heading */}
       <div className="heading">
         <span>WORKSPACE</span>
+
         <h1>Settings</h1>
+
         <p>Tune the display to your kitchen rhythm.</p>
       </div>
 
-      {/* Kitchen Card */}
+      {/* Kitchen Preferences Card */}
       <div className="kitchen-card">
 
         <div className="card-title">
@@ -66,14 +29,12 @@ function Settings() {
 
         </div>
 
-        {/* Row 1 */}
+        {/* Setting 1 */}
         <div className="setting-row">
 
           <div>
             <h3>Auto-sort by oldest first</h3>
-            <p>
-              New orders appear at the top of each column.
-            </p>
+            <p>New orders appear at the top of each column.</p>
           </div>
 
           <label className="switch">
@@ -83,14 +44,12 @@ function Settings() {
 
         </div>
 
-        {/* Row 2 */}
+        {/* Setting 2 */}
         <div className="setting-row">
 
           <div>
             <h3>Highlight urgent orders</h3>
-            <p>
-              Pulsing red ring on cards over 20 min.
-            </p>
+            <p>Pulsing red ring on cards over 20 min.</p>
           </div>
 
           <label className="switch">
@@ -100,14 +59,12 @@ function Settings() {
 
         </div>
 
-        {/* Row 3 */}
+        {/* Setting 3 */}
         <div className="setting-row">
 
           <div>
             <h3>Auto-archive after</h3>
-            <p>
-              Move completed orders to history.
-            </p>
+            <p>Move completed orders to history.</p>
           </div>
 
           <select>
@@ -119,6 +76,7 @@ function Settings() {
         </div>
 
       </div>
+
     </div>
   );
 }
