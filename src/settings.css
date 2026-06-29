@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f8f4ef;
+}
+
+/* PAGE */
+.page {
+  min-height: 100vh;
+  background: #f8f4ef;
+}
+
+/* ================= TOP BAR ================= */
+
+.topbar {
+  height: 110px;
+  background: #fcf8f5;
+  border-bottom: 1px solid #ebe4dc;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+}
+
+.top-left p {
+  font-size: 14px;
+  color: #7b7b7b;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.top-left h2 {
+  font-size: 20px;
+  color: #111827;
+  font-weight: 700;
+}
+
+/* Search */
+
+.search-box {
+  width: 620px;
+  height: 64px;
+
+  background: white;
+  border: 1px solid #ebe4dc;
+  border-radius: 22px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 0 22px;
+
+  font-size: 26px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 22px;
+  background: transparent;
+}
+
+.search-box input::placeholder {
+  color: #9ca3af;
+}
+
+/* Right */
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.time-box {
+  background: white;
+  border: 1px solid #ebe4dc;
+  border-radius: 22px;
+
+  height: 64px;
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.notification {
+  width: 64px;
+  height: 64px;
+
+  background: white;
+  border: 1px solid #ebe4dc;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  position: relative;
+}
+
+.notification span {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  width: 28px;
+  height: 28px;
+
+  background: #ff4d4f;
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile {
+  background: white;
+  border: 1px solid #ebe4dc;
+  border-radius: 24px;
+
+  height: 72px;
+  padding: 0 22px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+  background: #fff2e7;
+  color: #ff7a00;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.profile h4 {
+  font-size: 22px;
+  color: #111827;
+}
+
+.profile p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* ================= HEADING ================= */
+
+.heading {
+  padding: 55px 45px 35px;
+}
+
+.heading span {
+  color: #ff7a00;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.heading h1 {
+  margin-top: 12px;
+  font-size: 76px;
+  color: #0f172a;
+}
+
+.heading p {
+  margin-top: 15px;
+  color: #667085;
+  font-size: 30px;
+}
+
+/* ================= CARD ================= */
+
+.kitchen-card {
+  background: white;
+  border: 1px solid #ebe4dc;
+  border-radius: 38px;
+
+  margin: 20px 35px;
+  padding: 40px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+
+  border-radius: 50%;
+  background: #fff3e8;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 34px;
+}
+
+.card-title h2 {
+  font-size: 42px;
+  color: #111827;
+}
+
+.card-title p {
+  margin-top: 10px;
+  font-size: 26px;
+  color: #667085;
+}
+
+/* Rows */
+
+.setting-row {
+  min-height: 150px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-top: 1px solid #efefef;
+}
+
+.setting-row h3 {
+  font-size: 36px;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.setting-row p {
+  font-size: 26px;
+  color: #667085;
+}
+
+/* Toggle */
+
+.switch {
+  position: relative;
+  width: 95px;
+  height: 52px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: #d8d8d8;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.slider::before {
+  content: "";
+
+  width: 42px;
+  height: 42px;
+
+  background: white;
+  border-radius: 50%;
+
+  position: absolute;
+  top: 5px;
+  left: 5px;
+
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: #ff7a00;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(42px);
+}
+
+/* Select */
+
+select {
+  width: 220px;
+  height: 64px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+
+  padding: 0 20px;
+  font-size: 24px;
+
+  background: white;
+  outline: none;
+}
+
+html,body,#root{width:100%;overflow-x:hidden}
+.page{max-width:1400px;margin:auto}
+@media (max-width:1200px){
+.topbar{flex-wrap:wrap;height:auto;padding:20px;gap:16px}
+.search-box{width:100%;max-width:600px;height:48px;font-size:16px}
+.search-box input{font-size:16px}
+.heading{padding:24px}
+.heading h1{font-size:42px}
+.heading p{font-size:18px}
+.kitchen-card{margin:20px;padding:24px}
+.card-title h2{font-size:28px}
+.card-title p,.setting-row p{font-size:16px}
+.setting-row h3{font-size:20px}
+.setting-row{min-height:90px}
+}
